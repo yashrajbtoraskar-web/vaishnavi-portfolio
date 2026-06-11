@@ -1,0 +1,47 @@
+import React from 'react';
+
+const Footer = () => {
+  return (
+    <footer className="bg-[#111111] text-[#d4d4d4] py-16 px-6 md:px-12 w-full font-mono text-[10px] md:text-xs tracking-widest flex flex-col justify-between min-h-[50vh]">
+
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8 w-full font-medium">
+        <div className="flex flex-col gap-1">
+          <p>Pharmaceutical QA/QC</p>
+          <p>GMP · GLP · GDP · QMS</p>
+          <p>Chemical & Microbial Analysis</p>
+        </div>
+        <div className="flex flex-col gap-1 md:items-center">
+          <p>CGPA: 8.33 · B.Pharm 2026</p>
+          <a href="#projects" className="underline hover:text-white transition-colors mt-1 underline-offset-4 decoration-1">View Project</a>
+        </div>
+        <div className="flex flex-col gap-1 md:items-end">
+          <p>Sangli, Maharashtra, India</p>
+          <p>{new Date().getFullYear()}</p>
+        </div>
+      </div>
+
+      <div className="w-full flex justify-center items-center py-20 md:py-24 overflow-hidden">
+        <h2 className="text-[14vw] md:text-[12vw] leading-none font-sans font-bold tracking-tighter lowercase select-none text-[#f4f4f4] w-full text-center">
+          vaishnavi
+        </h2>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8 w-full items-end font-medium">
+        <div className="flex flex-col gap-6">
+          <a href="#contact" className="underline hover:text-white transition-colors underline-offset-4 decoration-1 font-bold">Contact</a>
+          <p className="text-white/60 font-mono text-[9px] md:text-[10px]">
+            &copy; {new Date().getFullYear()} Vaishnavi Sunilkumar Mane | B.Pharm QA/QC
+          </p>
+        </div>
+        <div className="flex flex-col gap-1 md:items-center">
+          <a href="mailto:vaishnavi31015@gmail.com" className="underline hover:text-white transition-colors underline-offset-4 decoration-1 lowercase">vaishnavi31015@gmail.com</a>
+        </div>
+        <div className="flex flex-col gap-1 md:items-end">
+          <a href="https://yashrajbtoraskar-web.github.io/Vaishnavi-Pharma" target="_blank" rel="noreferrer" className="underline hover:text-white transition-colors underline-offset-4 decoration-1">Live Project ↗</a>
+        </div>
+      </div>
+    </footer>
+  );
+};
+
+export default Footer;

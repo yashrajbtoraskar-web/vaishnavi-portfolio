@@ -45,7 +45,7 @@ const Projects = () => {
             </div>
 
             <a
-              href="https://yashrajbtoraskar-web.github.io/Vaishnavi-Pharma"
+              href="https://vyaish.vercel.app/"
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-3 px-6 py-3 rounded-full bg-[#2E7D6B] text-white font-bold text-sm hover:bg-[#4FA893] transition-all duration-300 self-start"

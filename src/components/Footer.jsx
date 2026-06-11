@@ -37,7 +37,10 @@ const Footer = () => {
           <a href="mailto:vaishnavi31015@gmail.com" className="underline hover:text-white transition-colors underline-offset-4 decoration-1 lowercase">vaishnavi31015@gmail.com</a>
         </div>
         <div className="flex flex-col gap-1 md:items-end">
-          <a href="https://yashrajbtoraskar-web.github.io/Vaishnavi-Pharma" target="_blank" rel="noreferrer" className="underline hover:text-white transition-colors underline-offset-4 decoration-1">Live Project ↗</a>
+          <a href="https://vyaish.vercel.app/" target="_blank" rel="noreferrer" className="underline hover:text-white transition-colors underline-offset-4 decoration-1">Live Project ↗</a>
+        </div>
+        <div className="flex flex-col gap-1 md:items-end">
+          <a href="https://github.com/yashrajbtoraskar-web/vaishnavi-portfolio/" target="_blank" rel="noreferrer" className="underline hover:text-white transition-colors underline-offset-4 decoration-1">Live Project code from git↗</a>
         </div>
       </div>
     </footer>

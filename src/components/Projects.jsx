@@ -78,7 +78,7 @@ const Projects = () => {
         {/* Education timeline card */}
         <div data-aos="fade-up" data-aos-delay="200" className="mt-12 grid grid-cols-1 md:grid-cols-3 gap-6">
           {[
-            { year: '2026', degree: 'B.Pharm', school: "Women's College of Pharmacy, Peth Vadgaon", score: 'CGPA 8.33' },
+            { year: '2026', degree: 'B.Pharm', school: "Women's College of Pharmacy, Peth Vadgaon", score: 'CGPA 7.48' },
             { year: '2022', degree: 'HSC', school: 'Sec. School & Jr. College, Bhilawadi', score: '63.50%' },
             { year: '2020', degree: 'SSC', school: 'Sec. School & Jr. College, Bhilawadi', score: '81.40%' },
           ].map(({ year, degree, school, score }) => (

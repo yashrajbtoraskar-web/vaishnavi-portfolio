@@ -33,7 +33,7 @@ const About = () => {
           </p>
           <div className="flex items-center gap-10 mt-8 flex-wrap">
             {[
-              { num: '8.33', label: 'B.Pharm CGPA' },
+              { num: '7.48', label: 'B.Pharm CGPA' },
               { num: '2 mo', label: 'QA/QC Internship' },
               { num: '2028', label: 'M.Pharm Expected' },
             ].map(({ num, label }) => (

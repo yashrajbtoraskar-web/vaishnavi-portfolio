@@ -26,16 +26,16 @@ const About = () => {
         <div data-aos="fade-left" data-aos-delay="200" className="flex-1 text-white mt-8 md:mt-0 relative z-20">
           <h2 className="text-4xl md:text-5xl font-black text-black mb-4">Hello!</h2>
           <p className="text-lg font-bold mb-6 leading-relaxed max-w-3xl text-green-50">
-            Hi, my name is <span className="text-black text-xl font-black mx-1 tracking-wide uppercase">Vaishnavi Mane</span>, a passionate final-year B.Pharm student based in Sangli, Maharashtra — dedicated to maintaining the highest standards of pharmaceutical quality, compliance, and patient safety.
+            Hi, my name is <span className="text-black text-xl font-black mx-1 tracking-wide uppercase">Vaishnavi Mane</span>, a passionate M.Pharm student based in Sangli, Maharashtra — dedicated to maintaining the highest standards of pharmaceutical quality, compliance, and patient safety.
           </p>
           <p className="text-base font-medium mb-8 leading-relaxed max-w-2xl text-green-100/80">
             With hands-on internship experience at GJC Pharmaceuticals and strong academic foundations in QA/QC, I bring a compliance-first mindset to every task — from chemical analysis and microbial testing to SOP documentation and quality management systems.
           </p>
           <div className="flex items-center gap-10 mt-8 flex-wrap">
             {[
-              { num: '8.33', label: 'CGPA' },
+              { num: '8.33', label: 'B.Pharm CGPA' },
               { num: '2 mo', label: 'QA/QC Internship' },
-              { num: '2026', label: 'Graduating' },
+              { num: '2028', label: 'M.Pharm Expected' },
             ].map(({ num, label }) => (
               <div key={label} data-aos="zoom-in" data-aos-delay="300">
                 <div className="text-3xl font-black text-black">{num}</div>
